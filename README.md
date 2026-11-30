@@ -22,6 +22,8 @@ O objetivo do projeto é permitir que o usuário organize suas atividades atrav�
 - Shared Preferences
 - Table Calendar
 
-<img width="1080" height="2400" alt="Screenshot_20261129_225928" src="https://github.com/user-attachments/assets/ac3e294b-78c6-4e47-aad9-372bdcaea11e" />
-<img width="1080" height="2400" alt="Screenshot_20261129_225702" src="https://github.com/user-attachments/assets/aceb91c7-3a1d-465e-8431-eb39e881a3a4" />
-<img width="1080" height="2400" alt="Screenshot_20261129_225809" src="https://github.com/user-attachments/assets/63abe95d-ac23-402f-875c-96f3e8984d5c" />
+<img width="1080" height="2400" alt="Screenshot_20261129_234548" src="https://github.com/user-attachments/assets/6f5b1e43-70d8-49f6-af1e-39402dd62c3c" />
+<img width="1080" height="2400" alt="Screenshot_20261129_234604" src="https://github.com/user-attachments/assets/aa270012-2db2-429e-8952-3877cafb5961" />
+<img width="1080" height="2400" alt="Screenshot_20261129_234624" src="https://github.com/user-attachments/assets/b17df303-071f-482a-8f23-8f62640ec19d" />
+
+
